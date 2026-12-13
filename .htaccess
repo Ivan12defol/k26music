@@ -1,0 +1,3 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?!php-site/public(?:/|$))(.*)$ php-site/public/$1 [L]

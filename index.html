@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111312">
+  <meta name="description" content="Музыкальные плейлисты нашего класса — слушай, открывай новое, делись любимым.">
+  <title>Классная частота — плейлисты класса</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data/playlists.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="index.html" aria-label="Классная частота — главная"><span class="wordmark-mark" aria-hidden="true">♫</span><span>классная<span class="wordmark-light">частота</span></span></a>
+    <a class="top-link" href="#playlists">Все плейлисты <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> ОБЩИЙ ЭФИР · НАШ КЛАСС</p>
+        <h1 id="page-title">У каждого —<br><span>свой саундтрек.</span></h1>
+        <p class="hero-description">Плейлисты, которыми мы делимся друг с другом. Слушай, находи новое, забирай с собой.</p>
+        <a class="hero-cta" href="#playlists">Смотреть подборки <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-disc"><div class="disc-grooves"></div><div class="disc-label"><span>КЧ</span></div></div>
+        <div class="art-note note-one">♪</div><div class="art-note note-two">♫</div>
+        <div class="art-caption">SIDE A<br>CLASS MIX</div>
+      </div>
+      <div class="hero-index"><span>PLAYLISTS</span><span id="playlist-count">—</span></div>
+    </section>
+
+    <section class="library" id="playlists" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">НАША МУЗЫКАЛЬНАЯ ПОЛКА</p><h2 id="library-title">Свежие подборки</h2></div>
+        <p class="library-note">Выбирай настроение.<br>Остальное — play.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-wrap"><span class="search-icon" aria-hidden="true">⌕</span><span class="sr-only">Поиск плейлистов</span><input id="playlist-search" type="search" placeholder="Название или автор" autocomplete="off"></label>
+        <div class="filters" role="group" aria-label="Фильтр по платформе">
+          <button class="filter-button is-active" type="button" data-platform="all" aria-pressed="true">Все</button>
+          <button class="filter-button" type="button" data-platform="SoundCloud" aria-pressed="false">SoundCloud</button>
+          <button class="filter-button" type="button" data-platform="Spotify" aria-pressed="false">Spotify</button>
+        </div>
+      </div>
+      <div id="playlist-grid" class="playlist-grid" aria-live="polite"></div>
+      <p id="empty-state" class="empty-state" hidden>Ничего не нашлось. Попробуй другой запрос.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark footer-mark" href="index.html"><span class="wordmark-mark" aria-hidden="true">♫</span><span>классная<span class="wordmark-light">частота</span></span></a><p>Собрано с любовью и хорошим вкусом.</p><span>© НАШ КЛАСС</span></footer>
+</body>
+</html>
